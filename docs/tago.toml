@@ -1,0 +1,10 @@
+title       = "sogou"
+baseURL     = "https://sogou-cli.tamnd.com/"
+description = "Sogou (搜狗) Chinese search engine from the terminal"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/sogou-cli"
